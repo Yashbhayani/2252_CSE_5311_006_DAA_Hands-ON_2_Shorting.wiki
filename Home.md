@@ -41,4 +41,6 @@ At this point, `[1, 2, 5, 5, 6, 9]` is the fully sorted list.
 ### Conclusion:
 
 Selection sort is the right approach because it establishes that the list of numbers given is taken, and in each iteration, the smallest unsorted element is fixed in its proper position, thus growing a sorted list. This means as the algorithm ends, all individual elements are placed in the right position, resulting in a sorted list. The whole technique is both simple and effective while guaranteeing that it is always useful on any set of values for sorting.
+***
+
 
